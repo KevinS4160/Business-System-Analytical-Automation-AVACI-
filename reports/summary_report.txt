@@ -1,17 +1,19 @@
 Business Analytics Automation Report
 =================================
-Total records processed: 10
-Total sales: $14750.00
-Total profit: $6090.00
-Average order value: $1475.00
-Best performing region: South
-Top product by sales: Alpha
-Best product margin: Beta
-Worst region margin: West
+Total records processed: 1000
+Total sales: $773850.00
+Total profit: $463442.60
+Average order value: $773.85
+Best performing region: Europe
+Top product by sales: Nikon Z9
+Best product margin: Fire Stick
+Worst region margin: Latin America
 
 Recommendations:
 1. Maintain current profit strategy, and focus on scaling high-margin offerings.
-2. Promote the top profit-driving product Alpha more aggressively.
-3. Review costs and pricing for Alpha to improve product margin.
-4. Investigate the operations and promotions in the West region to improve profitability.
-5. The South region is leading sales; consider replicating its tactics in lower-performing regions.
+2. Promote the top profit-driving product Nikon Z9 more aggressively.
+3. Review costs and pricing for Kindle Paperwhite to improve product margin.
+4. Investigate the operations and promotions in the Latin America region to improve profitability.
+5. Increase focus on higher-value product bundles or upsells to raise average order value.
+6. Scale high-margin products: ASUS ROG, Canon EOS R6, HP Envy
+7. Explore 9 untapped region-product combinations

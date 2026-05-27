@@ -1,0 +1,77 @@
+2026-05-27 15:39:47,020 - src.logger - INFO - Loaded data from data\amazon_sales_1k.csv: 1000 records
+2026-05-27 15:39:47,028 - src.logger - INFO - Data validation passed for 1000 records
+2026-05-27 15:39:47,029 - src.logger - INFO - Cleaned data: 1000 records retained
+2026-05-27 15:39:47,044 - src.logger - INFO - Computed KPIs: Sales=$773,850, Profit=$463,443
+2026-05-27 15:39:47,067 - src.logger - INFO - Identified 2 growth opportunities
+2026-05-27 15:39:47,067 - src.logger - INFO - Running advanced analytics...
+2026-05-27 15:39:47,070 - src.logger - INFO - Detected 12 sales anomalies
+2026-05-27 15:39:47,072 - src.logger - INFO - Generated 30-day sales forecast
+2026-05-27 15:39:47,089 - src.logger - INFO - Segmented 40 products into 3 tiers
+2026-05-27 15:39:47,094 - src.logger - INFO - Calculated CLV metrics for 6 regions
+2026-05-27 15:39:47,098 - src.logger - INFO - Generating visualizations...
+2026-05-27 15:39:48,397 - src.logger - INFO - Saved figure: reports\sales_by_region.png
+2026-05-27 15:39:48,991 - src.logger - INFO - Saved figure: reports\sales_trend.png
+2026-05-27 15:39:49,398 - src.logger - INFO - Saved figure: reports\profit_by_product.png
+2026-05-27 15:39:49,809 - src.logger - INFO - Saved figure: reports\units_by_product.png
+2026-05-27 15:39:50,260 - src.logger - INFO - Saved figure: reports\profit_margin_by_product.png
+2026-05-27 15:39:50,660 - src.logger - INFO - Saved figure: reports\sales_vs_cost_by_region.png
+2026-05-27 15:39:51,522 - src.logger - INFO - Saved figure: reports\region_product_heatmap.png
+2026-05-27 15:39:52,021 - src.logger - INFO - Saved figure: reports\cumulative_profit.png
+2026-05-27 15:39:52,022 - src.logger - INFO - Exporting reports...
+2026-05-27 15:39:52,594 - src.logger - INFO - Exported report to Excel: reports\detailed_report.xlsx
+2026-05-27 15:39:52,604 - src.logger - INFO - Exported data to CSV: reports\raw_data.csv
+2026-05-27 15:39:52,641 - src.logger - INFO - Exported aggregated report: reports\aggregated_metrics.xlsx
+2026-05-27 15:39:52,641 - src.logger - INFO - Pipeline complete. Reports saved to reports
+2026-05-27 15:47:49,138 - src.logger - INFO - Loaded data from data\amazon_sales_1k.csv: 1000 records
+2026-05-27 15:47:49,199 - src.logger - INFO - Data validation passed for 271 records
+2026-05-27 15:47:49,201 - src.logger - INFO - Cleaned data: 271 records retained
+2026-05-27 15:47:49,210 - src.logger - INFO - Computed KPIs: Sales=$109,442, Profit=$65,872
+2026-05-27 15:47:49,230 - src.logger - INFO - Identified 2 growth opportunities
+2026-05-27 15:47:51,878 - src.logger - INFO - Segmented 10 products into 3 tiers
+2026-05-27 15:47:51,884 - src.logger - INFO - Generated 30-day sales forecast
+2026-05-27 15:47:52,603 - src.logger - INFO - Detected 7 sales anomalies
+2026-05-27 15:47:52,610 - src.logger - INFO - Calculated CLV metrics for 6 regions
+2026-05-27 15:48:15,502 - src.logger - INFO - Loaded data from data\amazon_sales_1k.csv: 1000 records
+2026-05-27 15:48:15,511 - src.logger - INFO - Data validation passed for 271 records
+2026-05-27 15:48:15,512 - src.logger - INFO - Cleaned data: 271 records retained
+2026-05-27 15:48:15,521 - src.logger - INFO - Computed KPIs: Sales=$109,442, Profit=$65,872
+2026-05-27 15:48:15,535 - src.logger - INFO - Identified 2 growth opportunities
+2026-05-27 15:48:18,135 - src.logger - INFO - Segmented 10 products into 3 tiers
+2026-05-27 15:48:18,142 - src.logger - INFO - Generated 30-day sales forecast
+2026-05-27 15:48:18,207 - src.logger - INFO - Detected 7 sales anomalies
+2026-05-27 15:48:18,213 - src.logger - INFO - Calculated CLV metrics for 6 regions
+2026-05-27 15:51:54,253 - src.logger - INFO - Loaded data from data\amazon_sales_1k.csv: 1000 records
+2026-05-27 15:51:54,306 - src.logger - INFO - Data validation passed for 271 records
+2026-05-27 15:51:54,308 - src.logger - INFO - Cleaned data: 271 records retained
+2026-05-27 15:51:54,316 - src.logger - INFO - Computed KPIs: Sales=$109,442, Profit=$65,872
+2026-05-27 15:51:54,329 - src.logger - INFO - Identified 2 growth opportunities
+2026-05-27 15:51:56,975 - src.logger - INFO - Segmented 10 products into 3 tiers
+2026-05-27 15:51:56,982 - src.logger - INFO - Generated 30-day sales forecast
+2026-05-27 15:51:57,365 - src.logger - INFO - Detected 7 sales anomalies
+2026-05-27 15:51:57,372 - src.logger - INFO - Calculated CLV metrics for 6 regions
+2026-05-27 16:12:05,493 - src.logger - INFO - Loaded data from data\amazon_sales_1k.csv: 1000 records
+2026-05-27 16:12:05,549 - src.logger - INFO - Data validation passed for 271 records
+2026-05-27 16:12:05,551 - src.logger - INFO - Cleaned data: 271 records retained
+2026-05-27 16:12:05,558 - src.logger - INFO - Computed KPIs: Sales=$109,442, Profit=$65,872
+2026-05-27 16:12:05,574 - src.logger - INFO - Identified 2 growth opportunities
+2026-05-27 16:12:08,351 - src.logger - INFO - Segmented 10 products into 3 tiers
+2026-05-27 16:12:08,362 - src.logger - INFO - Generated 30-day sales forecast
+2026-05-27 16:12:08,897 - src.logger - INFO - Detected 7 sales anomalies
+2026-05-27 16:12:08,905 - src.logger - INFO - Calculated CLV metrics for 6 regions
+2026-05-27 16:14:37,214 - src.logger - INFO - Loaded data from data\amazon_sales_1k.csv: 1000 records
+2026-05-27 16:14:37,269 - src.logger - INFO - Data validation passed for 271 records
+2026-05-27 16:14:37,270 - src.logger - INFO - Cleaned data: 271 records retained
+2026-05-27 16:14:37,278 - src.logger - INFO - Computed KPIs: Sales=$109,442, Profit=$65,872
+2026-05-27 16:14:37,293 - src.logger - INFO - Identified 2 growth opportunities
+2026-05-27 16:14:40,018 - src.logger - INFO - Segmented 10 products into 3 tiers
+2026-05-27 16:14:40,025 - src.logger - INFO - Generated 30-day sales forecast
+2026-05-27 16:14:40,474 - src.logger - INFO - Detected 7 sales anomalies
+2026-05-27 16:14:40,482 - src.logger - INFO - Calculated CLV metrics for 6 regions
+2026-05-27 16:15:14,643 - src.logger - INFO - Data validation passed for 271 records
+2026-05-27 16:15:14,644 - src.logger - INFO - Cleaned data: 271 records retained
+2026-05-27 16:15:14,652 - src.logger - INFO - Computed KPIs: Sales=$109,442, Profit=$65,872
+2026-05-27 16:15:14,667 - src.logger - INFO - Identified 2 growth opportunities
+2026-05-27 16:15:17,366 - src.logger - INFO - Segmented 10 products into 3 tiers
+2026-05-27 16:15:17,373 - src.logger - INFO - Generated 30-day sales forecast
+2026-05-27 16:15:17,441 - src.logger - INFO - Detected 7 sales anomalies
+2026-05-27 16:15:17,448 - src.logger - INFO - Calculated CLV metrics for 6 regions
